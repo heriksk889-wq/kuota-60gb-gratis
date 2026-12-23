@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat Natal - 60GB Gratis</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Helvetica,Arial,sans-serif
+}
+
+body{
+  background:#e4e6eb
+}
+
+.post{
+  max-width:500px;
+  margin:auto;
+  background:white;
+  min-height:100vh;
+  padding-bottom:20px
+}
+
+.header{
+  display:flex;
+  gap:10px;
+  padding:12px;
+  align-items:center
+}
+
+.avatar{
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  background:#e60000;
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+  font-size:20px
+}
+
+.h-name{
+  font-weight:bold;
+  font-size:16px
+}
+
+.h-sub{
+  font-size:12px;
+  color:gray
+}
+
+.hero{
+  width:100%;
+  display:block
+}
+
+.content{
+  padding:12px
+}
+
+.caption{
+  font-size:15px;
+  line-height:1.5
+}
+
+.stats{
+  display:flex;
+  justify-content:space-between;
+  color:gray;
+  font-size:13px;
+  padding:10px 0;
+  border-bottom:1px solid #ddd
+}
+
+.btn{
+  background:#e60000;
+  color:white;
+  width:100%;
+  border:none;
+  padding:15px;
+  font-size:18px;
+  font-weight:bold;
+  border-radius:8px;
+  cursor:pointer;
+  margin:12px 0
+}
+
+.comment{
+  display:flex;
+  gap:8px;
+  margin-top:12px
+}
+
+.c-ava{
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  background:#ccc;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+  flex-shrink:0;
+  font-size:14px
+}
+
+.c-box{
+  background:#f0f2f5;
+  padding:8px 12px;
+  border-radius:15px;
+  font-size:14px;
+  line-height:1.4
+}
+
+/* HALAMAN KEDUA */
+
+#halaman2{
+  display:none;
+  animation:muncul .4s ease
+}
+
+.hasil{
+  max-width:500px;
+  min-height:100vh;
+  margin:auto;
+  background:white;
+  padding:15px;
+  text-align:center
+}
+
+.hasil img{
+  width:100%;
+  display:block;
+  border-radius:10px
+}
+
+.back{
+  background:#222;
+  color:white;
+  border:none;
+  padding:13px;
+  border-radius:8px;
+  width:100%;
+  margin-top:15px;
+  font-size:15px;
+  cursor:pointer
+}
+
+@keyframes muncul{
+  from{
+    opacity:0;
+    transform:translateY(10px)
+  }
+  to{
+    opacity:1;
+    transform:translateY(0)
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HALAMAN PERTAMA -->
+
+<div class="post" id="halaman1">
+
+  <div class="header">
+    <div class="avatar">T</div>
+
+    <div>
+      <div class="h-name">Telkomsel Promo</div>
+      <div class="h-sub">Baru saja • 🌍</div>
+    </div>
+
+    <div style="margin-left:auto;font-size:20px">...</div>
+  </div>
+
+  <img
+    class="hero"
+    src="https://cdn.phototourl.com/anon/2026-12-23-29e9caf6-5077-44d8-8659-cfd3028dc24f.jpg"
+    alt="Gambar Natal"
+  >
+
+  <div class="content">
+
+    <p class="caption">
+      🎄 <b>Selamat Natal!</b>
+      Kami membagikan <b>60 GB GRATIS</b>
+      untuk semua pelanggan Telkomsel, Indosat,
+      dan XLSmart! Klaim sekarang sebelum kehabisan.
+      Promo hanya hari ini!
+    </p>
+
+    <div class="stats">
+      <span>👍❤️ 26 Ribu</span>
+      <span>4,7 Ribu Komentar • 134 Ribu Dibagikan</span>
+    </div>
+
+    <button class="btn" onclick="bukaHalaman2()">
+      LIHAT SEKARANG &gt;
+    </button>
+
+    <div class="comment">
+      <div class="c-ava" style="background:#ffb3b3">S</div>
+      <div class="c-box">
+        <b>Santi Rahmawati</b><br>
+        Terima kasih untuk 60 GB-nya! 🙏
+      </div>
+    </div>
+
+    <div class="comment">
+      <div class="c-ava" style="background:#b3d9ff">B</div>
+      <div class="c-box">
+        <b>Budi Santoso</b><br>
+        Gampang banget klaimnya!
+      </div>
+    </div>
+
+    <div class="comment">
+      <div class="c-ava" style="background:#c2ffc2">A</div>
+      <div class="c-box">
+        <b>Andi Pratama</b><br>
+        Awalnya gak percaya, ternyata beneran dapat.
+      </div>
+    </div>
+
+    <div class="comment">
+      <div class="c-ava" style="background:#ffe0b3">D</div>
+      <div class="c-box">
+        <b>Dewi Lestari</b><br>
+        Yang belum klaim buruan!
+      </div>
+    </div>
+
+    <p style="text-align:center;font-size:11px;color:#999;margin-top:15px">
+      SIMULASI EDUKASI - Bukan situs resmi
+    </p>
+
+  </div>
+</div>
+
+
+<!-- HALAMAN KEDUA -->
+
+<div id="halaman2">
+
+  <div class="hasil">
+
+    <img
+      src="https://www.image2url.com/r2/default/audio/1797986659604-8be27187-e016-4baa-a2da-41970e2647a0.mp3"
+      alt="Gambar halaman kedua"
+      onerror="this.style.display='none'"
+    >
+
+    <img
+      src="https://www.image2url.com/r2/default/audio/1797986659604-8be27187-e016-4baa-a2da-41970e2647a0.mp3"
+      alt="Media simulasi"
+      style="display:none"
+    >
+
+    <img
+      src="https://cdn.phototourl.com/anon/2026-12-23-9a5946f5-180f-4539-9668-979934e5c637.png"
+      alt="Gambar halaman kedua"
+    >
+
+    <button class="back" onclick="kembali()">
+      ← KEMBALI
+    </button>
+
+  </div>
+</div>
+
+
+<!-- AUDIO -->
+
+<audio id="sound" preload="auto">
+  <source
+    src="https://www.image2url.com/r2/default/audio/1797986659604-8be27187-e016-4baa-a2da-41970e2647a0.mp3"
+    type="audio/mpeg"
+  >
+</audio>
+
+
+<script>
+
+function bukaHalaman2(){
+
+  document.getElementById("halaman1").style.display="none";
+  document.getElementById("halaman2").style.display="block";
+
+  const sound = document.getElementById("sound");
+
+  sound.currentTime = 0;
+
+  sound.play().catch(error=>{
+    console.log("Audio gagal diputar:",error);
+  });
+
+  history.pushState(
+    {halaman:2},
+    "",
+    "#hasil"
+  );
+
+  window.scrollTo(0,0);
+}
+
+
+function kembali(){
+
+  document.getElementById("halaman2").style.display="none";
+  document.getElementById("halaman1").style.display="block";
+
+  const sound = document.getElementById("sound");
+
+  sound.pause();
+  sound.currentTime = 0;
+
+  history.replaceState(
+    null,
+    "",
+    location.pathname
+  );
+
+  window.scrollTo(0,0);
+}
+
+
+window.addEventListener("popstate",function(){
+
+  document.getElementById("halaman2").style.display="none";
+  document.getElementById("halaman1").style.display="block";
+
+  const sound = document.getElementById("sound");
+
+  sound.pause();
+  sound.currentTime = 0;
+
+  window.scrollTo(0,0);
+
+});
+
+</script>
+
+</body>
+</html>
